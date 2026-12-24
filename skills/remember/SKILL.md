@@ -1,0 +1,39 @@
+---
+name: remember
+description: "Saves one decision, fact, preference or lesson to the user's Agent Memory, so it can be found in a later chat or in another connected app. Use when the user says \"remember this\", \"save this to memory\" or \"note that we decided\", wants to correct something saved earlier, asks to forget something (the skill marks it as no longer valid and explains how to erase it), or accepts an offer to save. Saves only what the user asked to keep."
+license: MIT
+---
+
+# Save to Agent Memory
+
+A saved note is stored in the user's Mnemoverse account. The user's other apps connected to that account can find it.
+
+## What to save
+
+- What the user asked to keep, or agreed to keep. When something durable comes up in the work (a decision with its reason, a correction, a lesson from a failure), offer once, in one line, and save after the user agrees.
+- Only the fact itself. Do not save the conversation, the contents of files, or details nobody asked to keep. Do not look through earlier chats, uploaded files or Claude's own memory for things to save.
+- Never passwords, API keys, tokens, payment data, one-time codes, government IDs or health records, even when asked. Refuse that part in one sentence and save the rest if anything is left.
+
+## How to save
+
+1. **Check the connection.** The tool is `memory_write`. If it is missing or asks for a sign-in, use the `setup` skill. Do not pretend that something was saved.
+2. **One fact per note.** Several facts are several notes. Say how many.
+3. **Write it so it makes sense on its own months later:** what was decided or observed, why, and where it came from when that is known. Keep the user's own words.
+4. **Choose the place.** Without `domain` the note goes to the user's general memory. To keep a project's notes together, pass a `domain` such as `project:maple`. Call `memory_stats` first and reuse the spelling that is already there, because a different spelling opens a separate store. Write to a shared room only when the user names it, and show the text first: its members will see the note, and it cannot be taken back.
+5. **Report the result.** Show the stored text word for word and say whether it was stored. If the answer says that the exact text is already saved, tell the user it is already there and do not reword it to get it in.
+
+## Correct a note
+
+Find the old note with `memory_read` and make sure it is the one the user means. Save the corrected statement with `memory_write` in the same `domain` as the old note, and pass the old note's id in `supersedes`. The old note is marked as outdated and kept: anyone who may read it can still look it up.
+
+In a shared room, save the corrected statement as a new note and say in it what it corrects. Pass `supersedes` there only if the description of `memory_write` says that rooms accept it.
+
+## Forget a note
+
+These tools cannot erase a note, so never say that one was erased. For the user's own notes, offer what is possible:
+
+- **Mark it as no longer valid.** Save a short statement that it no longer applies, in the same `domain`, with the old note's id in `supersedes`. Do not repeat the text the user wants forgotten. The old text is kept, and a search can still return it, marked as outdated, until the user turns on **Hide replaced memories** in the console under **Settings**.
+- **Erase one note for good.** The user does this outside the chat, through the REST API or by writing to support@mnemoverse.com. Give them the note's id. If the note was ever corrected, each earlier version has its own id and has to be erased too: `memory_history` lists them all. The steps are at https://mnemoverse.com/docs/api/claude-apps#delete-a-memory.
+- **Erase all personal memory.** In the console at https://console.mnemoverse.com, under **Settings**, the user can clear all personal memory or delete the account. Clearing does not touch notes in shared rooms. After an account deletion they stay too, except in a room the user owns where nobody else can write: that room is deleted with the account.
+
+To ask for a note to be removed from a shared room, the user writes to support@mnemoverse.com. Support reviews the request.
