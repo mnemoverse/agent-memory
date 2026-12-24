@@ -1,6 +1,6 @@
 ---
 name: remember
-description: "Saves one decision, fact, preference or lesson to the user's Agent Memory, so it can be found in a later chat or in another connected app. Use when the user says \"remember this\", \"save this to memory\" or \"note that we decided\", wants to correct something saved earlier, asks to forget something (the skill marks it as no longer valid and explains how to erase it), or accepts an offer to save. Saves only what the user asked to keep."
+description: "Saves one decision, fact, preference or lesson to the user's Agent Memory, so it can be found in a later chat or in another connected app. Use when the user says \"remember this\", \"save this to memory\" or \"note that we decided\", wants to correct something saved earlier, asks to forget, delete, remove or erase a note (the skill says what can be done and which versions have to be erased), or accepts an offer to save. Saves only what the user asked to keep."
 license: MIT
 ---
 
@@ -33,7 +33,7 @@ In a shared room, save the corrected statement as a new note and say in it what 
 These tools cannot erase a note, so never say that one was erased. For the user's own notes, offer what is possible:
 
 - **Mark it as no longer valid.** Save a short statement that it no longer applies, in the same `domain`, with the old note's id in `supersedes`. Do not repeat the text the user wants forgotten. The old text is kept, and a search can still return it, marked as outdated, until the user turns on **Hide replaced memories** in the console under **Settings**.
-- **Erase one note for good.** The user does this outside the chat, through the REST API or by writing to support@mnemoverse.com. Give them the note's id. If the note was ever corrected, each earlier version has its own id and has to be erased too: `memory_history` lists them all. The steps are at https://mnemoverse.com/docs/api/claude-apps#delete-a-memory.
+- **Erase one note for good.** The user does this outside the chat, through the REST API or by writing to support@mnemoverse.com. Call `memory_history` with the note's id first. Every entry in its `revisions` is a version of this note, even when its text looks different, and each has its own id. All of them have to be erased, so give the user every id. The steps are at https://mnemoverse.com/docs/api/claude-apps#delete-a-memory.
 - **Erase all personal memory.** In the console at https://console.mnemoverse.com, under **Settings**, the user can clear all personal memory or delete the account. Clearing does not touch notes in shared rooms. After an account deletion they stay too, except in a room the user owns where nobody else can write: that room is deleted with the account.
 
 To ask for a note to be removed from a shared room, the user writes to support@mnemoverse.com. Support reviews the request.
