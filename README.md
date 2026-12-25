@@ -55,7 +55,7 @@ Your own notes stay in your Mnemoverse account until you delete them.
 - **Erase one note:** Claude cannot do this. You can, through the REST API: [steps](https://mnemoverse.com/docs/api/claude-apps#delete-a-memory). If the note was corrected, each version is erased separately, so you can keep the ones you still want. If you get stuck, write to support@mnemoverse.com.
 - **Erase all personal memory:** clear it, or delete the account, in the console under **Settings**.
 
-A note saved to a shared room stays there for its members while the room exists, also after you are removed from the room or delete your account. A room you own then passes to another member who can write in it. A room you archived, or where nobody else can write, is normally deleted with your account. To ask for a note to be removed from a room, write to support@mnemoverse.com.
+A note saved to a shared room stays there for its members while the room exists, also after you are removed from the room or delete your account. When you delete your account, each room you own passes to another member who can write in it. There are two exceptions: a room you had archived, and a room of yours where nobody else can write. These are normally deleted with your account. To ask for a note to be removed from a room, write to support@mnemoverse.com.
 
 [Privacy policy](https://mnemoverse.com/docs/legal/privacy-policy) · [Terms](https://mnemoverse.com/docs/legal/terms-of-service) · [Support](https://mnemoverse.com/support)
 

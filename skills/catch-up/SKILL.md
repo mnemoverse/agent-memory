@@ -8,7 +8,11 @@ license: MIT
 
 A search answers "what do I know about X". Catching up asks "what happened lately", and that needs the newest entries in order. The tool is `memory_list_recent`. If it is missing or asks for a sign-in, use the `setup` skill.
 
-1. **Choose the scope.** All of the user's own notes need no `domain`. For one project, pass the exact name of the domain that holds its notes; `memory_stats` lists the domains. If the project has no domain of its own, list all the notes and report only those about the project. A shared room is a separate store: pass its address as `domain`. `memory_list_rooms` lists the rooms with their addresses. For the user's notes and a room, make one listing for each.
+1. **Choose the scope.** One listing reads one scope. For the user's own notes and a room, make one listing for each.
+   - **The user's own notes:** no `domain`. The listing covers all their domains and no room.
+   - **One domain that the user names:** pass its exact name as `domain`. `memory_stats` lists the names.
+   - **One project:** list the user's own notes and report only what concerns the project, because a note about it can be in any domain. If the listing is not finished after five pages, list the project's own domain too, and say that notes about the project in other domains may be missing.
+   - **A shared room:** a separate store. Pass its address as `domain`; `memory_list_rooms` gives the addresses. If the user names a room and a project, list the room and report only what concerns the project.
 2. **Set the starting point.** Pass `since` with the time the user last looked and `time_basis: "added"`. Write the time in ISO 8601 with the user's UTC offset, for example `2026-12-21T00:00:00+01:00`: a time without an offset is read as UTC. If the user does not know the time, take the start of the last working day and say so.
 3. **Read to the end.** A page can be short because its entries are long. While the answer carries a cursor, ask for the next page with it and keep the other arguments the same. Stopping at the first page reads as "nothing else happened" when it did. After five pages, report what you have and ask whether to go on.
 
