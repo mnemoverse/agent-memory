@@ -13,5 +13,8 @@
       "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
       "category": "productivity"
     }
-  ]
+  ],
+  "renames": {
+    "agent-memory": "mnemoverse-agent-memory"
+  }
 }
