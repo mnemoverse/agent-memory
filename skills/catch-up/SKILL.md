@@ -15,7 +15,7 @@ A search answers "what do I know about X". Catching up asks "what happened latel
 
    For the user's own notes and a room, make one listing for each.
 2. **Set the starting point.** Pass `since` with the time the user last looked and `time_basis: "added"`. Write the time in ISO 8601 with the user's UTC offset, for example `2026-12-21T00:00:00+01:00`: a time without an offset is read as UTC. If the user does not know the time, take the start of the last working day and say so.
-3. **Read to the end.** A page can be short because its entries are long. While the answer carries a cursor, ask for the next page with it and keep the other arguments the same. Stopping at the first page reads as "nothing else happened" when it did. After five pages, report what you have, say that older notes from this period are not read yet, and ask whether to go on.
+3. **Read to the end.** A page can be short because its entries are long. While the answer carries a cursor, ask for the next page with it and keep the other arguments the same. Stopping at the first page reads as "nothing else happened" when it did. If the fifth page still carries a cursor, stop there: report what you have, say that older notes from this period are not read yet, and ask whether to go on.
 
 ## How to report
 
