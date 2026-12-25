@@ -1,0 +1,29 @@
+{
+  "name": "mnemoverse-agent-memory",
+  "displayName": "Agent Memory · AI Second Brain",
+  "version": "1.0.0",
+  "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
+  "author": {
+    "name": "UINSIDE",
+    "email": "hello@mnemoverse.com",
+    "url": "https://mnemoverse.com"
+  },
+  "homepage": "https://mnemoverse.com",
+  "repository": "https://github.com/mnemoverse/agent-memory",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://mnemoverse.com/docs/api/claude-apps",
+  "supportUrl": "https://mnemoverse.com/support",
+  "privacyPolicyUrl": "https://mnemoverse.com/docs/legal/privacy-policy",
+  "termsOfServiceUrl": "https://mnemoverse.com/docs/legal/terms-of-service",
+  "keywords": [
+    "memory",
+    "agent-memory",
+    "ai-memory",
+    "second-brain",
+    "long-term-memory",
+    "shared-memory",
+    "project-context",
+    "mcp"
+  ]
+}
