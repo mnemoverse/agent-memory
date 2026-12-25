@@ -18,5 +18,5 @@ For "what is new" questions use the `catch-up` skill. It lists entries by date, 
 
 ## When the user judges a note
 
-- **The user says a note helped or misled:** record it with `memory_feedback`, outcome `1` or `-1`. Pass the id of the note whose text you used. A rating changes how later searches rank that note. It does not change or remove the note. For a note from a room, pass the room's address as `domain`. Someone who can only read the room cannot rate.
+- **Only when the user says that a note helped or misled:** record it with `memory_feedback`, outcome `1` or `-1`. Pass the id of the note whose text you used. A rating changes how later searches rank that note. It does not change or remove the note. For a note from a room, pass the room's address as `domain`. Someone who can only read the room cannot rate.
 - **A note is wrong or out of date:** say so and offer to correct it with the `remember` skill.

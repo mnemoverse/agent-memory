@@ -51,9 +51,9 @@ The plugin does not read your files, your earlier chats or Claude's own memory. 
 
 Your own notes stay in your Mnemoverse account until you delete them.
 
-- **Correct a note:** ask Claude. The earlier version is marked as outdated and kept, and a search can still return it until you turn on **Hide replaced memories** in the [console](https://console.mnemoverse.com) under **Settings**.
+- **Correct a note:** ask Claude. The earlier version is marked as outdated and kept, and an ordinary search can still return it until you turn on **Hide replaced memories** in the [console](https://console.mnemoverse.com) under **Settings**.
 - **Erase one note:** Claude cannot do this. You can, through the REST API: [steps](https://mnemoverse.com/docs/api/claude-apps#delete-a-memory). If the note was corrected, erase its earlier versions too. If you get stuck, write to support@mnemoverse.com.
-- **Erase everything:** clear all your personal memory, or delete the account, in the console under **Settings**.
+- **Erase all personal memory:** clear it, or delete the account, in the console under **Settings**.
 
 A note saved to a shared room stays there for its members, also after you are removed from the room or delete your account. The exception is a room you own where nobody else can write: it is deleted with your account. To ask for a note to be removed from a room, write to support@mnemoverse.com.
 
