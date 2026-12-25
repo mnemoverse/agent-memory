@@ -1,0 +1,17 @@
+{
+  "name": "mnemoverse-agent-memory",
+  "description": "Agent Memory by Mnemoverse: long-term memory for Claude, shared with your other AI apps.",
+  "owner": {
+    "name": "Mnemoverse by UINSIDE",
+    "email": "hello@mnemoverse.com",
+    "url": "https://mnemoverse.com"
+  },
+  "plugins": [
+    {
+      "name": "mnemoverse-agent-memory",
+      "source": "./",
+      "description": "Save a decision, a preference or a project fact once, and find it again in a later chat, in your other AI apps, or in a room you share with a teammate. Made by Mnemoverse.",
+      "category": "productivity"
+    }
+  ]
+}
