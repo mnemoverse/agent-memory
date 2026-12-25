@@ -1,6 +1,6 @@
 ---
 name: catch-up
-description: "Lists what was added to the user's Agent Memory, or to a shared room, since a given time, newest first. Use when the user asks what is new in memory or in a room, for example \"catch me up on my Agent Memory\", \"what was saved since Monday\" or \"any new notes in the room\"."
+description: "Lists what was added to the user's Agent Memory, or to a shared room, since a given time, newest first. Use when the user asks what is new in memory or in a room, for example \"catch me up on my Agent Memory\", \"what was saved since Monday\" or \"any new notes in the room\", or picks up a project after a break or a handoff from another session and asks what was saved meanwhile."
 license: MIT
 ---
 

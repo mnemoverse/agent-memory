@@ -1,6 +1,6 @@
 ---
 name: recall
-description: "Searches the user's Agent Memory for something saved earlier, in this app or in another one, and answers with what was saved and when. Use when the user asks what was saved or says \"check Agent Memory\" or \"check my memory\", or asks about an earlier decision, agreement or preference that is not in this chat."
+description: "Searches the user's Agent Memory for something saved earlier, in this app or in another one such as ChatGPT, Codex or Cursor, and answers with what was saved and when. Use when the user asks what was saved or says \"check Agent Memory\" or \"check my memory\", or asks about an earlier decision, agreement or preference that is not in this chat."
 license: MIT
 ---
 

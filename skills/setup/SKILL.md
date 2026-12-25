@@ -1,6 +1,6 @@
 ---
 name: setup
-description: "Connects Agent Memory and checks that it works. Use when the user asks to connect, sign in to or check memory, when the memory tools are missing, or when a memory call fails with a sign-in error."
+description: "Connects Agent Memory, the Mnemoverse MCP server, and checks that it works. Use when the user asks to connect, sign in to or check memory, when the memory tools are missing, or when a memory call fails with a sign-in error."
 license: MIT
 ---
 
@@ -14,9 +14,9 @@ Call `memory_stats` with `{}`. A successful answer means that memory is connecte
 
 ## Connect
 
-**Claude on the web, desktop and mobile, and Cowork.** Open **Customize > Plugins > Agent Memory** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse` and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization, then each member connects with their own account.
+**Claude on the web, desktop and mobile, and Cowork.** Open **Customize > Plugins > Agent Memory · AI Second Brain** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse` and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization, then each member connects with their own account.
 
-**Claude Code.** Run `/mcp`, choose `plugin:agent-memory:mnemoverse`, or the entry the user added earlier for the same server, then **Authenticate**, and finish the sign-in in the browser.
+**Claude Code.** Run `/mcp`, choose `plugin:mnemoverse-agent-memory:mnemoverse`, or the entry the user added earlier for the same server, then **Authenticate**, and finish the sign-in in the browser.
 
 Give only the steps for the app the user is in. If you cannot tell which one it is, ask.
 

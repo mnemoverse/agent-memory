@@ -1,8 +1,8 @@
-# Agent Memory
+# Agent Memory · AI Second Brain
 
-Save a decision, a preference or a project fact once, and find it again in a later chat, in your other AI apps, or in a room you share with a teammate.
+Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate.
 
-Agent Memory is made and run by [Mnemoverse](https://mnemoverse.com). Sign-in happens in the browser with a Mnemoverse account: once for the Claude apps and once for Claude Code. After about 30 days without use you sign in again. The free plan is enough to start and needs no card. There is no key to copy.
+Agent Memory is made and run by [Mnemoverse](https://mnemoverse.com). Its publisher in the Claude directory is UINSIDE Inc., the company behind Mnemoverse. Sign-in happens in the browser with a Mnemoverse account: once for the Claude apps and once for Claude Code. After about 30 days without use you sign in again. The free plan is enough to start and needs no card. There is no key to copy.
 
 ## Try it
 
@@ -15,15 +15,15 @@ Claude also has a memory of its own. Naming Agent Memory tells it where the note
 
 ## Connect
 
-**Claude on the web, desktop and mobile, and Cowork.** Add the plugin, open **Customize > Plugins > Agent Memory** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse`, and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization. Then each member signs in with their own account.
+**Claude on the web, desktop and mobile, and Cowork.** Add the plugin, open **Customize > Plugins > Agent Memory · AI Second Brain** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse`, and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization. Then each member signs in with their own account.
 
 **Claude Code** (2.1.275 or later). Install the plugin in a session:
 
 ```
-/plugin install agent-memory --marketplace mnemoverse/agent-memory
+/plugin install mnemoverse-agent-memory --marketplace mnemoverse/agent-memory
 ```
 
-Then run `/mcp`, choose `plugin:agent-memory:mnemoverse` and **Authenticate**. If nothing new is listed, run `/reload-plugins` first. If the same server was set up before under another name, for example `mnemoverse`, choose that entry. The permission page may call Claude Code "An application" and say that you return to `localhost`: that is Claude Code on your own computer.
+Then run `/mcp`, choose `plugin:mnemoverse-agent-memory:mnemoverse` and **Authenticate**. If nothing new is listed, run `/reload-plugins` first. If the same server was set up before under another name, for example `mnemoverse`, choose that entry. The permission page may call Claude Code "An application" and say that you return to `localhost`: that is Claude Code on your own computer.
 
 If you already use Mnemoverse in another app, sign in with the same account: every account has its own memory. If you have our earlier plugin, Mnemoverse Memory, you need only one of the two: both use the same server and the same account, so your notes are the same in both. Guides: [Claude apps](https://mnemoverse.com/docs/api/claude-apps), [Claude Code](https://mnemoverse.com/docs/api/claude).
 
@@ -55,7 +55,7 @@ Your own notes stay in your Mnemoverse account until you delete them.
 - **Erase one note:** Claude cannot do this. You can, through the REST API: [steps](https://mnemoverse.com/docs/api/claude-apps#delete-a-memory). If the note was corrected, each version is erased separately, so you can keep the ones you still want. If you get stuck, write to support@mnemoverse.com.
 - **Erase all personal memory:** clear it, or delete the account, in the console under **Settings**.
 
-A note saved to a shared room stays there for its members, also after you are removed from the room or delete your account. The exception is a room you own where nobody else can write: it is deleted with your account. To ask for a note to be removed from a room, write to support@mnemoverse.com.
+A note saved to a shared room stays there for its members, also after you are removed from the room or delete your account. The exception is a room you own where nobody else can write: it is normally deleted with your account. To ask for a note to be removed from a room, write to support@mnemoverse.com.
 
 [Privacy policy](https://mnemoverse.com/docs/legal/privacy-policy) · [Terms](https://mnemoverse.com/docs/legal/terms-of-service) · [Support](https://mnemoverse.com/support)
 
