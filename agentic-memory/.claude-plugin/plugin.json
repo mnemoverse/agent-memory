@@ -1,0 +1,27 @@
+{
+  "name": "agentic-memory",
+  "displayName": "Agentic Memory",
+  "version": "1.0.0",
+  "description": "Save a decision, a preference or a project fact once, and find it again in a later chat, in your other AI apps, or in a room you share with a teammate. Made by Mnemoverse.",
+  "author": {
+    "name": "UINSIDE Inc.",
+    "email": "hello@mnemoverse.com",
+    "url": "https://mnemoverse.com"
+  },
+  "homepage": "https://mnemoverse.com",
+  "repository": "https://github.com/mnemoverse/agent-memory",
+  "license": "MIT",
+  "documentationUrl": "https://mnemoverse.com/docs/api/claude-apps",
+  "supportUrl": "https://mnemoverse.com/support",
+  "privacyPolicyUrl": "https://mnemoverse.com/docs/legal/privacy-policy",
+  "termsOfServiceUrl": "https://mnemoverse.com/docs/legal/terms-of-service",
+  "keywords": [
+    "memory",
+    "agent-memory",
+    "long-term-memory",
+    "shared-memory",
+    "project-context",
+    "decisions",
+    "mcp"
+  ]
+}
