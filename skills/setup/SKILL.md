@@ -6,7 +6,7 @@ license: MIT
 
 # Connect Agent Memory
 
-Agent Memory is run by Mnemoverse. The plugin declares one remote server, `mnemoverse`, at `https://mcp.mnemoverse.com/mcp`. The user signs in to it in the browser with a Mnemoverse account, once for the Claude apps and once for Claude Code. A free account is enough and needs no card. No API key is involved: never ask for a key or a password.
+Agent Memory is run by Mnemoverse. The plugin connects to one remote server, named `mnemoverse` and run by Mnemoverse. The user signs in to it in the browser with a Mnemoverse account, once for the Claude apps and once for Claude Code. A free account is enough and needs no card. No API key is involved: never ask for a key or a password.
 
 ## Check first
 
@@ -16,7 +16,7 @@ Call `memory_stats` with `{}`. A successful answer means that memory is connecte
 
 **Claude on the web, desktop and mobile, and Cowork.** Open **Customize > Plugins > Agent Memory · AI Second Brain** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse` and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization, then each member connects with their own account.
 
-**Claude Code.** Run `/mcp`, choose `plugin:mnemoverse-agent-memory:mnemoverse`, or the entry the user added earlier for the same server, then **Authenticate**, and finish the sign-in in the browser.
+**Claude Code.** Ask the user to open the list of MCP servers in Claude Code, choose the `mnemoverse` entry of this plugin, or the entry they added earlier for the same server, then **Authenticate**, and finish the sign-in in the browser.
 
 Give only the steps for the app the user is in. If you cannot tell which one it is, ask.
 

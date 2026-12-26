@@ -17,22 +17,16 @@ Claude also has a memory of its own. Naming Agent Memory tells it where the note
 
 **Claude on the web, desktop and mobile, and Cowork.** Add the plugin, open **Customize > Plugins > Agent Memory · AI Second Brain** (**Settings > Plugins** if there is no **Customize** in the sidebar), go to **Connectors**, connect `mnemoverse`, and finish the sign-in in the browser. On Team and Enterprise plans an Owner first adds the connector for the organization. Then each member signs in with their own account.
 
-**Claude Code** (2.1.275 or later). Install the plugin in a session:
-
-```
-/plugin install mnemoverse-agent-memory --marketplace mnemoverse/agent-memory
-```
-
-Then run `/mcp`, choose `plugin:mnemoverse-agent-memory:mnemoverse` and **Authenticate**. If nothing new is listed, run `/reload-plugins` first. If the same server was set up before under another name, for example `mnemoverse`, choose that entry. The permission page may call Claude Code "An application" and say that you return to `localhost`: that is Claude Code on your own computer.
+**Claude Code** (2.1.275 or later). Add the plugin and sign in as the [Claude Code guide](https://mnemoverse.com/docs/api/claude) shows. The permission page may call Claude Code "An application" and say that you return to an address on your own computer: that is Claude Code. If you set up the Mnemoverse server there before, use that entry: you do not need a second one.
 
 If you already use Mnemoverse in another app, sign in with the same account: every account has its own memory. If you have our earlier plugin, Mnemoverse Memory, you need only one of the two: both use the same server and the same account, so your notes are the same in both. Guides: [Claude apps](https://mnemoverse.com/docs/api/claude-apps), [Claude Code](https://mnemoverse.com/docs/api/claude).
 
 ## What is inside
 
-- **One remote server**, `https://mcp.mnemoverse.com/mcp`, run by Mnemoverse. Eleven of its tools are for notes and rooms. One, `vault_list`, shows the names and descriptions of secrets you keep in the separate Mnemoverse Vault, never their values.
+- **One remote server**, run by Mnemoverse at mcp.mnemoverse.com. Eleven of its tools are for notes and rooms. One, `vault_list`, shows the names and descriptions of secrets you keep in the separate Mnemoverse Vault, never their values.
 - **Five skills:** `recall` finds a saved note, `remember` saves or corrects one, `catch-up` lists what was added lately, `share` creates and joins rooms, `setup` connects the account and checks it.
 
-The plugin has no scripts, hooks or local programs. It runs nothing on your computer.
+The plugin runs nothing on your computer.
 
 ## What is sent, and when
 
