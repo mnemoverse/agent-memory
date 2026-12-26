@@ -23,7 +23,7 @@ If you already use Mnemoverse in another app, sign in with the same account: eve
 
 ## What is inside
 
-- **One remote server**, run by Mnemoverse at mcp.mnemoverse.com. Eleven of its tools are for notes and rooms. One, `vault_list`, shows the names and descriptions of secrets you keep in the separate Mnemoverse Vault, never their values.
+- **One remote server**, run by Mnemoverse. Eleven of its tools are for notes and rooms. One, `vault_list`, shows the names and descriptions of secrets you keep in the separate Mnemoverse Vault, never their values.
 - **Five skills:** `recall` finds a saved note, `remember` saves or corrects one, `catch-up` lists what was added lately, `share` creates and joins rooms, `setup` connects the account and checks it.
 
 The plugin runs nothing on your computer.
