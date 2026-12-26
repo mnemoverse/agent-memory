@@ -1,6 +1,6 @@
 ---
 name: share
-description: "Creates, joins and uses a shared memory room, so that a teammate or a second account can find the same notes. Use when the user wants to share notes with someone, asks to create a room, to invite or remove a person, or which rooms they have, pastes an invite code that starts with mnvr_, or asks what is in a room."
+description: "Creates, joins and uses a shared memory room, so that a teammate, a team or a second account can find the same notes. Use when the user wants to share notes with someone or to use an Agent Memory room as a shared knowledge base, asks to create a room, to invite or remove a person, or which rooms they have, pastes an invite code that starts with mnvr_, or asks what is in a room."
 license: MIT
 ---
 

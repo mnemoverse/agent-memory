@@ -1,17 +1,20 @@
 {
   "name": "mnemoverse-agent-memory",
-  "description": "Agent Memory by Mnemoverse: long-term memory for Claude, shared with your other AI apps.",
+  "description": "Agent Memory by Mnemoverse: long-term memory for Claude, ChatGPT and your other AI agents.",
   "owner": {
-    "name": "Mnemoverse",
+    "name": "UINSIDE Inc.",
     "email": "hello@mnemoverse.com",
     "url": "https://mnemoverse.com"
   },
   "plugins": [
     {
-      "name": "agent-memory",
+      "name": "mnemoverse-agent-memory",
       "source": "./",
-      "description": "Save a decision, a preference or a project fact once, and find it again in a later chat, in your other AI apps, or in a room you share with a teammate. Made by Mnemoverse.",
+      "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
       "category": "productivity"
     }
-  ]
+  ],
+  "renames": {
+    "agent-memory": "mnemoverse-agent-memory"
+  }
 }
