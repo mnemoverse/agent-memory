@@ -10,7 +10,7 @@
     {
       "name": "mnemoverse-agent-memory",
       "source": "./",
-      "description": "Connect Claude and ChatGPT to one Mnemoverse account. Save a personal decision with this Claude memory plugin. After a correction, ask Agent Memory in a new chat what changed and why. Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. Long-term, persistent, and personal until you share it. Find a decision in your shared notes. AI agent memory tools made by Mnemoverse.",
+      "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. In a new chat, find shared notes or ask what changed in a personal note you corrected. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
       "category": "productivity"
     }
   ],
