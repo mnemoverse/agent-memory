@@ -1,8 +1,8 @@
 {
   "name": "mnemoverse-agent-memory",
   "displayName": "Agent Memory · AI Second Brain",
-  "version": "1.0.4",
-  "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a teammate. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
+  "version": "1.0.5",
+  "description": "Cross-app memory for Claude, ChatGPT and your other AI agents. Save notes, decisions and project context once, then recall them across chats or in a room shared with a coworker. Long-term, persistent, and personal until you share it. Made by Mnemoverse.",
   "author": {
     "name": "UINSIDE Inc.",
     "email": "hello@mnemoverse.com",
